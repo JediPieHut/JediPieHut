@@ -1,10 +1,10 @@
 # Brooke Whatnall · [JediPieHut](https://jedipiehut.com/)
 
-Start with [Nextbike Router](https://brookewhatnall.com/router/), the Android route planner I built for work in Berlin.
+Start with [Bike Router](https://brookewhatnall.com/router/), the Android route planner I built for work in Berlin.
 
-[Watch the video](https://brookewhatnall.com/router/#videoSlot) · [View the presentation (PDF)](https://github.com/JediPieHut/nextbike-router-showcase/blob/main/assets/nextbike-router-presentation.pdf) · [Read the case study](https://github.com/JediPieHut/nextbike-router-showcase/blob/main/docs/CASE-STUDY.md)
+[Watch the video](https://brookewhatnall.com/router/#videoSlot) · [View the presentation (PDF)](https://github.com/JediPieHut/bike-router-showcase/blob/main/assets/bike-router-presentation.pdf) · [Read the case study](https://github.com/JediPieHut/bike-router-showcase/blob/main/docs/CASE-STUDY.md)
 
-On a bike-share service shift, a full van means the nearest pickup has to wait until a delivery. Try the [separate simulator](https://jedipiehut.github.io/nextbike-router-showcase/site/) with six bikes and three stations. Both demos use fictional data. The film ends with a forecasting proposal I have not built.
+On a bike-share service shift, a full van means the nearest pickup has to wait until a delivery. Try the [separate simulator](https://jedipiehut.github.io/bike-router-showcase/site/) with six bikes and three stations. Both demos use fictional data. The film ends with a forecasting proposal I have not built.
 
 I decide how the software should work. AI coding agents help me implement and review the code. I test the route suggestions on shift.
 
