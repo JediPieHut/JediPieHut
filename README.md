@@ -12,7 +12,7 @@ I build apps, dashboards and automations for small teams and am open to software
 
 ## Other projects
 
-- [BandRaven](https://bandraven.com/) tracks new records from favourite artists and labels.
+- [BandRaven](https://bandraven.com/) helps me find new music from the artists and labels I follow.
 - I built **G-Force** for a paragliding office. The team still uses it to see who is flying and when they are due back. [Try the flight desk](https://jedipiehut.github.io/gforce-dashboard-showcase/) with fictional flights.
 - [CareerBeaver](https://github.com/JediPieHut/careerbeaver-site) is a Mac app in development. Read the job advert beside your draft letter as you edit it.
 - [littleKairos](https://littlekairos.com/hunt.html) helps you compare vacancies, keep the advert and track replies in your browser. [Try it with six fictional jobs](https://github.com/JediPieHut/littlekairos-showcase#try-the-same-decision). No account needed.
