@@ -1,8 +1,8 @@
 # Brooke Whatnall · [JediPieHut](https://jedipiehut.com/)
 
-Start with [Bike Router](https://brookewhatnall.com/router/), the Android route planner I built for my shifts in Berlin. The app and its source are private. You can try the route planner in the web demo.
+Start with [Bike Router](https://jedipiehut.com/router/), the Android route planner I built for my shifts in Berlin. The app and its source are private. You can try the route planner in the web demo.
 
-[Watch the video](https://brookewhatnall.com/router/#videoSlot) · [View the presentation (PDF)](https://github.com/JediPieHut/bike-router-showcase/blob/main/assets/bike-router-presentation.pdf) · [Read the case study](https://github.com/JediPieHut/bike-router-showcase/blob/main/docs/CASE-STUDY.md)
+[Watch the video](https://jedipiehut.com/router/#videoSlot) · [View the presentation (PDF)](https://github.com/JediPieHut/bike-router-showcase/blob/main/assets/bike-router-presentation.pdf) · [Read the case study](https://github.com/JediPieHut/bike-router-showcase/blob/main/docs/CASE-STUDY.md)
 
 On a bike-share service shift, a full van means the nearest pickup has to wait until a delivery. Try the [separate simulator](https://jedipiehut.github.io/bike-router-showcase/site/) with six bikes and three stations. Both demos use fictional data. The film ends with a forecasting proposal I have not built.
 
