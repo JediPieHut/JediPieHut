@@ -14,6 +14,5 @@ For Bike Router, I decide how the route planner should work and test the suggest
 
 ## Other work
 
-- [CareerBeaver](https://github.com/JediPieHut/careerbeaver-site) is a Mac app in development. Read the job advert beside your draft letter as you edit it.
 - [littleKairos](https://littlekairos.com/hunt.html) helps you compare vacancies, keep the advert and track replies in your browser. [Try it with six fictional jobs](https://github.com/JediPieHut/littlekairos-showcase#try-the-same-decision). No account needed.
 - [MyPlace](https://github.com/JediPieHut/myplace#install-myplace) is a Hermes dashboard with custom tabs, in alpha. Keep it on localhost. It has no login.
